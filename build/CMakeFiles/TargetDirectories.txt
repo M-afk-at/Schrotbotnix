@@ -1,3 +1,0 @@
-/home/gaming/Dokumente/Lego_Minestroms/MindstormsEV3/build/CMakeFiles/robot_test.dir
-/home/gaming/Dokumente/Lego_Minestroms/MindstormsEV3/build/CMakeFiles/edit_cache.dir
-/home/gaming/Dokumente/Lego_Minestroms/MindstormsEV3/build/CMakeFiles/rebuild_cache.dir
